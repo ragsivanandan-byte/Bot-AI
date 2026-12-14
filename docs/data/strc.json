@@ -1,14 +1,14 @@
 {
   "symbol": "STRC",
-  "generated_utc": "2026-12-07T17:52:43Z",
+  "generated_utc": "2026-12-14T23:53:38Z",
   "live": false,
   "source": "snapshot local",
   "par": 100.0,
   "ipo_price": 90.0,
   "first_trade": "2025-07-30",
   "default_apy": 0.09,
-  "interpolated_weeks": 61,
-  "weeks": 71,
+  "interpolated_weeks": 62,
+  "weeks": 72,
   "latest_close": 88.59,
   "weekly_closes": [
     {
@@ -363,6 +363,11 @@
     },
     {
       "date": "2026-12-04",
+      "close": 88.59,
+      "estimated": true
+    },
+    {
+      "date": "2026-12-11",
       "close": 88.59,
       "estimated": true
     }
